@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\TodaLindaFrontEndV3.props" />
+</Project>

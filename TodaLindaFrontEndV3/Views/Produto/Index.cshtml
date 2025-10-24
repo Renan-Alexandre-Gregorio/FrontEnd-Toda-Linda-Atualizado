@@ -1,0 +1,132 @@
+﻿@{
+    ViewBag.Title = "Produto | Toda Linda";
+}
+
+<div class="container mt-5">
+    <div class="row">
+        <!-- Galeria lateral -->
+        <div class="col-md-6 d-flex">
+            <div class="d-flex flex-column align-items-center me-3">
+                <div class="thumb"></div>
+                <div class="thumb"></div>
+                <div class="thumb"></div>
+                <div class="thumb"></div>
+            </div>
+
+            <!-- Imagem principal -->
+            <div class="main-image position-relative d-flex justify-content-center align-items-center">
+                <h3 class="fw-bold">FOTO</h3>
+                <button class="btn-nav left">&#10094;</button>
+                <button class="btn-nav right">&#10095;</button>
+            </div>
+        </div>
+
+        <!-- Informações do produto -->
+        <div class="col-md-6 info">
+            <h3 class="fw-bold">Nome do produto</h3>
+            <p class="text-muted mb-1">Código: 0000000000</p>
+            <p class="text-dark">Avaliação > <span class="text-warning fw-bold">0.0</span></p>
+
+            <h4 class="fw-bold mt-3">R$ 00,00</h4>
+            <p>4x de R$ 00,00* sem juros no Cartão da loja</p>
+
+            <div class="mt-4">
+                <strong>Cores:</strong>
+                <div class="d-flex align-items-center mt-2">
+                    <div class="color"></div>
+                </div>
+            </div>
+
+            <div class="mt-4">
+                <strong>Tamanho:</strong>
+                <div class="mt-2">
+                    <button class="btn-size">P</button>
+                    <button class="btn-size">M</button>
+                    <button class="btn-size">G</button>
+                    <button class="btn-size">GG</button>
+                </div>
+            </div>
+
+            <div class="mt-4">
+                <button class="btn-buy">Comprar</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    body {
+        font-family: 'Poppins', sans-serif;
+        background-color: #fff;
+    }
+
+    .thumb {
+        width: 60px;
+        height: 60px;
+        background-color: #d9d9d9;
+        border: 1px solid #000;
+        border-radius: 50%;
+        margin-bottom: 15px;
+    }
+
+    .main-image {
+        width: 100%;
+        height: 400px;
+        background-color: #d9d9d9;
+        border-radius: 10px;
+        position: relative;
+    }
+
+    .btn-nav {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        background: #fff;
+        border: none;
+        font-size: 1.5rem;
+        padding: 8px 12px;
+        cursor: pointer;
+        border-radius: 50%;
+        box-shadow: 0 0 5px rgba(0,0,0,0.2);
+    }
+
+    .btn-nav.left { left: 10px; }
+    .btn-nav.right { right: 10px; }
+
+    .color {
+        width: 40px;
+        height: 40px;
+        background-color: #000;
+        border: 1px solid #000;
+        border-radius: 50%;
+    }
+
+    .btn-size {
+        border: 1px solid #000;
+        background: transparent;
+        padding: 8px 16px;
+        margin-right: 8px;
+        cursor: pointer;
+        transition: 0.2s;
+    }
+
+    .btn-size:hover {
+        background: #000;
+        color: #fff;
+    }
+
+    .btn-buy {
+        background-color: #d91c1c;
+        color: #fff;
+        border: none;
+        padding: 12px 50px;
+        font-size: 1.2rem;
+        border-radius: 6px;
+        cursor: pointer;
+        transition: background 0.3s;
+    }
+
+    .btn-buy:hover {
+        background-color: #b91515;
+    }
+</style>

@@ -1,0 +1,451 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\SENAI3EM\\Desktop\\Front-End-Toda-Linda-V1--main\\Front-End-Toda-Linda-V1--main\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4CBD9C43-0A4C-4A27-8CAA-FA92D74C37A3}|TodaLindaFrontEndV3\\TodaLindaFrontEndV3.csproj|c:\\users\\senai3em\\desktop\\front-end-toda-linda-v1--main\\front-end-toda-linda-v1--main\\todalindafrontendv3\\views\\produto\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4CBD9C43-0A4C-4A27-8CAA-FA92D74C37A3}|TodaLindaFrontEndV3\\TodaLindaFrontEndV3.csproj|solutionrelative:todalindafrontendv3\\views\\produto\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CBD9C43-0A4C-4A27-8CAA-FA92D74C37A3}|TodaLindaFrontEndV3\\TodaLindaFrontEndV3.csproj|c:\\users\\senai3em\\desktop\\front-end-toda-linda-v1--main\\front-end-toda-linda-v1--main\\todalindafrontendv3\\controllers\\admistradorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CBD9C43-0A4C-4A27-8CAA-FA92D74C37A3}|TodaLindaFrontEndV3\\TodaLindaFrontEndV3.csproj|solutionrelative:todalindafrontendv3\\controllers\\admistradorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CBD9C43-0A4C-4A27-8CAA-FA92D74C37A3}|TodaLindaFrontEndV3\\TodaLindaFrontEndV3.csproj|c:\\users\\senai3em\\desktop\\front-end-toda-linda-v1--main\\front-end-toda-linda-v1--main\\todalindafrontendv3\\views\\admistrador\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4CBD9C43-0A4C-4A27-8CAA-FA92D74C37A3}|TodaLindaFrontEndV3\\TodaLindaFrontEndV3.csproj|solutionrelative:todalindafrontendv3\\views\\admistrador\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CBD9C43-0A4C-4A27-8CAA-FA92D74C37A3}|TodaLindaFrontEndV3\\TodaLindaFrontEndV3.csproj|c:\\users\\senai3em\\desktop\\front-end-toda-linda-v1--main\\front-end-toda-linda-v1--main\\todalindafrontendv3\\views\\novidades\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4CBD9C43-0A4C-4A27-8CAA-FA92D74C37A3}|TodaLindaFrontEndV3\\TodaLindaFrontEndV3.csproj|solutionrelative:todalindafrontendv3\\views\\novidades\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CBD9C43-0A4C-4A27-8CAA-FA92D74C37A3}|TodaLindaFrontEndV3\\TodaLindaFrontEndV3.csproj|c:\\users\\senai3em\\desktop\\front-end-toda-linda-v1--main\\front-end-toda-linda-v1--main\\todalindafrontendv3\\controllers\\novidadescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CBD9C43-0A4C-4A27-8CAA-FA92D74C37A3}|TodaLindaFrontEndV3\\TodaLindaFrontEndV3.csproj|solutionrelative:todalindafrontendv3\\controllers\\novidadescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CBD9C43-0A4C-4A27-8CAA-FA92D74C37A3}|TodaLindaFrontEndV3\\TodaLindaFrontEndV3.csproj|c:\\users\\senai3em\\desktop\\front-end-toda-linda-v1--main\\front-end-toda-linda-v1--main\\todalindafrontendv3\\views\\admistrador\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4CBD9C43-0A4C-4A27-8CAA-FA92D74C37A3}|TodaLindaFrontEndV3\\TodaLindaFrontEndV3.csproj|solutionrelative:todalindafrontendv3\\views\\admistrador\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CBD9C43-0A4C-4A27-8CAA-FA92D74C37A3}|TodaLindaFrontEndV3\\TodaLindaFrontEndV3.csproj|c:\\users\\senai3em\\desktop\\front-end-toda-linda-v1--main\\front-end-toda-linda-v1--main\\todalindafrontendv3\\models\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CBD9C43-0A4C-4A27-8CAA-FA92D74C37A3}|TodaLindaFrontEndV3\\TodaLindaFrontEndV3.csproj|solutionrelative:todalindafrontendv3\\models\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CBD9C43-0A4C-4A27-8CAA-FA92D74C37A3}|TodaLindaFrontEndV3\\TodaLindaFrontEndV3.csproj|c:\\users\\senai3em\\desktop\\front-end-toda-linda-v1--main\\front-end-toda-linda-v1--main\\todalindafrontendv3\\views\\admistrador\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4CBD9C43-0A4C-4A27-8CAA-FA92D74C37A3}|TodaLindaFrontEndV3\\TodaLindaFrontEndV3.csproj|solutionrelative:todalindafrontendv3\\views\\admistrador\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CBD9C43-0A4C-4A27-8CAA-FA92D74C37A3}|TodaLindaFrontEndV3\\TodaLindaFrontEndV3.csproj|c:\\users\\senai3em\\desktop\\front-end-toda-linda-v1--main\\front-end-toda-linda-v1--main\\todalindafrontendv3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CBD9C43-0A4C-4A27-8CAA-FA92D74C37A3}|TodaLindaFrontEndV3\\TodaLindaFrontEndV3.csproj|solutionrelative:todalindafrontendv3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CBD9C43-0A4C-4A27-8CAA-FA92D74C37A3}|TodaLindaFrontEndV3\\TodaLindaFrontEndV3.csproj|c:\\users\\senai3em\\desktop\\front-end-toda-linda-v1--main\\front-end-toda-linda-v1--main\\todalindafrontendv3\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4CBD9C43-0A4C-4A27-8CAA-FA92D74C37A3}|TodaLindaFrontEndV3\\TodaLindaFrontEndV3.csproj|solutionrelative:todalindafrontendv3\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CBD9C43-0A4C-4A27-8CAA-FA92D74C37A3}|TodaLindaFrontEndV3\\TodaLindaFrontEndV3.csproj|c:\\users\\senai3em\\desktop\\front-end-toda-linda-v1--main\\front-end-toda-linda-v1--main\\todalindafrontendv3\\views\\shared\\_layout_carrinho.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4CBD9C43-0A4C-4A27-8CAA-FA92D74C37A3}|TodaLindaFrontEndV3\\TodaLindaFrontEndV3.csproj|solutionrelative:todalindafrontendv3\\views\\shared\\_layout_carrinho.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CBD9C43-0A4C-4A27-8CAA-FA92D74C37A3}|TodaLindaFrontEndV3\\TodaLindaFrontEndV3.csproj|c:\\users\\senai3em\\desktop\\front-end-toda-linda-v1--main\\front-end-toda-linda-v1--main\\todalindafrontendv3\\controllers\\produtocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CBD9C43-0A4C-4A27-8CAA-FA92D74C37A3}|TodaLindaFrontEndV3\\TodaLindaFrontEndV3.csproj|solutionrelative:todalindafrontendv3\\controllers\\produtocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CBD9C43-0A4C-4A27-8CAA-FA92D74C37A3}|TodaLindaFrontEndV3\\TodaLindaFrontEndV3.csproj|c:\\users\\senai3em\\desktop\\front-end-toda-linda-v1--main\\front-end-toda-linda-v1--main\\todalindafrontendv3\\controllers\\cdacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CBD9C43-0A4C-4A27-8CAA-FA92D74C37A3}|TodaLindaFrontEndV3\\TodaLindaFrontEndV3.csproj|solutionrelative:todalindafrontendv3\\controllers\\cdacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CBD9C43-0A4C-4A27-8CAA-FA92D74C37A3}|TodaLindaFrontEndV3\\TodaLindaFrontEndV3.csproj|c:\\users\\senai3em\\desktop\\front-end-toda-linda-v1--main\\front-end-toda-linda-v1--main\\todalindafrontendv3\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4CBD9C43-0A4C-4A27-8CAA-FA92D74C37A3}|TodaLindaFrontEndV3\\TodaLindaFrontEndV3.csproj|solutionrelative:todalindafrontendv3\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CBD9C43-0A4C-4A27-8CAA-FA92D74C37A3}|TodaLindaFrontEndV3\\TodaLindaFrontEndV3.csproj|c:\\users\\senai3em\\desktop\\front-end-toda-linda-v1--main\\front-end-toda-linda-v1--main\\todalindafrontendv3\\views\\cda\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4CBD9C43-0A4C-4A27-8CAA-FA92D74C37A3}|TodaLindaFrontEndV3\\TodaLindaFrontEndV3.csproj|solutionrelative:todalindafrontendv3\\views\\cda\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CBD9C43-0A4C-4A27-8CAA-FA92D74C37A3}|TodaLindaFrontEndV3\\TodaLindaFrontEndV3.csproj|c:\\users\\senai3em\\desktop\\front-end-toda-linda-v1--main\\front-end-toda-linda-v1--main\\todalindafrontendv3\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CBD9C43-0A4C-4A27-8CAA-FA92D74C37A3}|TodaLindaFrontEndV3\\TodaLindaFrontEndV3.csproj|solutionrelative:todalindafrontendv3\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CBD9C43-0A4C-4A27-8CAA-FA92D74C37A3}|TodaLindaFrontEndV3\\TodaLindaFrontEndV3.csproj|c:\\users\\senai3em\\desktop\\front-end-toda-linda-v1--main\\front-end-toda-linda-v1--main\\todalindafrontendv3\\controllers\\carrinhocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CBD9C43-0A4C-4A27-8CAA-FA92D74C37A3}|TodaLindaFrontEndV3\\TodaLindaFrontEndV3.csproj|solutionrelative:todalindafrontendv3\\controllers\\carrinhocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CBD9C43-0A4C-4A27-8CAA-FA92D74C37A3}|TodaLindaFrontEndV3\\TodaLindaFrontEndV3.csproj|c:\\users\\senai3em\\desktop\\front-end-toda-linda-v1--main\\front-end-toda-linda-v1--main\\todalindafrontendv3\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4CBD9C43-0A4C-4A27-8CAA-FA92D74C37A3}|TodaLindaFrontEndV3\\TodaLindaFrontEndV3.csproj|solutionrelative:todalindafrontendv3\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CBD9C43-0A4C-4A27-8CAA-FA92D74C37A3}|TodaLindaFrontEndV3\\TodaLindaFrontEndV3.csproj|c:\\users\\senai3em\\desktop\\front-end-toda-linda-v1--main\\front-end-toda-linda-v1--main\\todalindafrontendv3\\views\\shared\\_layout_cda.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4CBD9C43-0A4C-4A27-8CAA-FA92D74C37A3}|TodaLindaFrontEndV3\\TodaLindaFrontEndV3.csproj|solutionrelative:todalindafrontendv3\\views\\shared\\_layout_cda.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CBD9C43-0A4C-4A27-8CAA-FA92D74C37A3}|TodaLindaFrontEndV3\\TodaLindaFrontEndV3.csproj|c:\\users\\senai3em\\desktop\\front-end-toda-linda-v1--main\\front-end-toda-linda-v1--main\\todalindafrontendv3\\views\\shared\\_layout_novidades.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4CBD9C43-0A4C-4A27-8CAA-FA92D74C37A3}|TodaLindaFrontEndV3\\TodaLindaFrontEndV3.csproj|solutionrelative:todalindafrontendv3\\views\\shared\\_layout_novidades.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CBD9C43-0A4C-4A27-8CAA-FA92D74C37A3}|TodaLindaFrontEndV3\\TodaLindaFrontEndV3.csproj|c:\\users\\senai3em\\desktop\\front-end-toda-linda-v1--main\\front-end-toda-linda-v1--main\\todalindafrontendv3\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4CBD9C43-0A4C-4A27-8CAA-FA92D74C37A3}|TodaLindaFrontEndV3\\TodaLindaFrontEndV3.csproj|solutionrelative:todalindafrontendv3\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CBD9C43-0A4C-4A27-8CAA-FA92D74C37A3}|TodaLindaFrontEndV3\\TodaLindaFrontEndV3.csproj|c:\\users\\senai3em\\desktop\\front-end-toda-linda-v1--main\\front-end-toda-linda-v1--main\\todalindafrontendv3\\views\\carrinho\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4CBD9C43-0A4C-4A27-8CAA-FA92D74C37A3}|TodaLindaFrontEndV3\\TodaLindaFrontEndV3.csproj|solutionrelative:todalindafrontendv3\\views\\carrinho\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CBD9C43-0A4C-4A27-8CAA-FA92D74C37A3}|TodaLindaFrontEndV3\\TodaLindaFrontEndV3.csproj|c:\\users\\senai3em\\desktop\\front-end-toda-linda-v1--main\\front-end-toda-linda-v1--main\\todalindafrontendv3\\views\\shared\\_layout_novidades.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{4CBD9C43-0A4C-4A27-8CAA-FA92D74C37A3}|TodaLindaFrontEndV3\\TodaLindaFrontEndV3.csproj|solutionrelative:todalindafrontendv3\\views\\shared\\_layout_novidades.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CBD9C43-0A4C-4A27-8CAA-FA92D74C37A3}|TodaLindaFrontEndV3\\TodaLindaFrontEndV3.csproj|c:\\users\\senai3em\\desktop\\front-end-toda-linda-v1--main\\front-end-toda-linda-v1--main\\todalindafrontendv3\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{4CBD9C43-0A4C-4A27-8CAA-FA92D74C37A3}|TodaLindaFrontEndV3\\TodaLindaFrontEndV3.csproj|solutionrelative:todalindafrontendv3\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CBD9C43-0A4C-4A27-8CAA-FA92D74C37A3}|TodaLindaFrontEndV3\\TodaLindaFrontEndV3.csproj|c:\\users\\senai3em\\desktop\\front-end-toda-linda-v1--main\\front-end-toda-linda-v1--main\\todalindafrontendv3\\controllers\\cddcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CBD9C43-0A4C-4A27-8CAA-FA92D74C37A3}|TodaLindaFrontEndV3\\TodaLindaFrontEndV3.csproj|solutionrelative:todalindafrontendv3\\controllers\\cddcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CBD9C43-0A4C-4A27-8CAA-FA92D74C37A3}|TodaLindaFrontEndV3\\TodaLindaFrontEndV3.csproj|c:\\users\\senai3em\\desktop\\front-end-toda-linda-v1--main\\front-end-toda-linda-v1--main\\todalindafrontendv3\\data\\migrations\\20251016180932_adbanco.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CBD9C43-0A4C-4A27-8CAA-FA92D74C37A3}|TodaLindaFrontEndV3\\TodaLindaFrontEndV3.csproj|solutionrelative:todalindafrontendv3\\data\\migrations\\20251016180932_adbanco.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "_Layout_Carrinho.cshtml",
+              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Desktop\\Front-End-Toda-Linda-V1--main\\Front-End-Toda-Linda-V1--main\\TodaLindaFrontEndV3\\Views\\Shared\\_Layout_Carrinho.cshtml",
+              "RelativeDocumentMoniker": "TodaLindaFrontEndV3\\Views\\Shared\\_Layout_Carrinho.cshtml",
+              "ToolTip": "C:\\Users\\SENAI3EM\\Desktop\\Front-End-Toda-Linda-V1--main\\Front-End-Toda-Linda-V1--main\\TodaLindaFrontEndV3\\Views\\Shared\\_Layout_Carrinho.cshtml",
+              "RelativeToolTip": "TodaLindaFrontEndV3\\Views\\Shared\\_Layout_Carrinho.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACUAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T20:36:34.301Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AdmistradorController.cs",
+              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Desktop\\Front-End-Toda-Linda-V1--main\\Front-End-Toda-Linda-V1--main\\TodaLindaFrontEndV3\\Controllers\\AdmistradorController.cs",
+              "RelativeDocumentMoniker": "TodaLindaFrontEndV3\\Controllers\\AdmistradorController.cs",
+              "ToolTip": "C:\\Users\\SENAI3EM\\Desktop\\Front-End-Toda-Linda-V1--main\\Front-End-Toda-Linda-V1--main\\TodaLindaFrontEndV3\\Controllers\\AdmistradorController.cs",
+              "RelativeToolTip": "TodaLindaFrontEndV3\\Controllers\\AdmistradorController.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAwwDkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T10:54:37.742Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Desktop\\Front-End-Toda-Linda-V1--main\\Front-End-Toda-Linda-V1--main\\TodaLindaFrontEndV3\\Views\\Novidades\\Index.cshtml",
+              "RelativeDocumentMoniker": "TodaLindaFrontEndV3\\Views\\Novidades\\Index.cshtml",
+              "ToolTip": "C:\\Users\\SENAI3EM\\Desktop\\Front-End-Toda-Linda-V1--main\\Front-End-Toda-Linda-V1--main\\TodaLindaFrontEndV3\\Views\\Novidades\\Index.cshtml",
+              "RelativeToolTip": "TodaLindaFrontEndV3\\Views\\Novidades\\Index.cshtml",
+              "ViewState": "AgIAACMAAAAAAAAAAAAAACUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T15:56:13.094Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "NovidadesController.cs",
+              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Desktop\\Front-End-Toda-Linda-V1--main\\Front-End-Toda-Linda-V1--main\\TodaLindaFrontEndV3\\Controllers\\NovidadesController.cs",
+              "RelativeDocumentMoniker": "TodaLindaFrontEndV3\\Controllers\\NovidadesController.cs",
+              "ToolTip": "C:\\Users\\SENAI3EM\\Desktop\\Front-End-Toda-Linda-V1--main\\Front-End-Toda-Linda-V1--main\\TodaLindaFrontEndV3\\Controllers\\NovidadesController.cs",
+              "RelativeToolTip": "TodaLindaFrontEndV3\\Controllers\\NovidadesController.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAwBAAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T15:57:15.226Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Produto.cs",
+              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Desktop\\Front-End-Toda-Linda-V1--main\\Front-End-Toda-Linda-V1--main\\TodaLindaFrontEndV3\\Models\\Produto.cs",
+              "RelativeDocumentMoniker": "TodaLindaFrontEndV3\\Models\\Produto.cs",
+              "ToolTip": "C:\\Users\\SENAI3EM\\Desktop\\Front-End-Toda-Linda-V1--main\\Front-End-Toda-Linda-V1--main\\TodaLindaFrontEndV3\\Models\\Produto.cs",
+              "RelativeToolTip": "TodaLindaFrontEndV3\\Models\\Produto.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAAAoAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T15:26:24.539Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Desktop\\Front-End-Toda-Linda-V1--main\\Front-End-Toda-Linda-V1--main\\TodaLindaFrontEndV3\\Views\\Admistrador\\Index.cshtml",
+              "RelativeDocumentMoniker": "TodaLindaFrontEndV3\\Views\\Admistrador\\Index.cshtml",
+              "ToolTip": "C:\\Users\\SENAI3EM\\Desktop\\Front-End-Toda-Linda-V1--main\\Front-End-Toda-Linda-V1--main\\TodaLindaFrontEndV3\\Views\\Admistrador\\Index.cshtml",
+              "RelativeToolTip": "TodaLindaFrontEndV3\\Views\\Admistrador\\Index.cshtml",
+              "ViewState": "AgIAACMAAAAAAAAAAAAuwC8AAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-24T15:32:56.783Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Desktop\\Front-End-Toda-Linda-V1--main\\Front-End-Toda-Linda-V1--main\\TodaLindaFrontEndV3\\Views\\Admistrador\\Edit.cshtml",
+              "RelativeDocumentMoniker": "TodaLindaFrontEndV3\\Views\\Admistrador\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\SENAI3EM\\Desktop\\Front-End-Toda-Linda-V1--main\\Front-End-Toda-Linda-V1--main\\TodaLindaFrontEndV3\\Views\\Admistrador\\Edit.cshtml",
+              "RelativeToolTip": "TodaLindaFrontEndV3\\Views\\Admistrador\\Edit.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABYAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-16T18:37:35.313Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Desktop\\Front-End-Toda-Linda-V1--main\\Front-End-Toda-Linda-V1--main\\TodaLindaFrontEndV3\\Views\\Produto\\Index.cshtml",
+              "RelativeDocumentMoniker": "TodaLindaFrontEndV3\\Views\\Produto\\Index.cshtml",
+              "ToolTip": "C:\\Users\\SENAI3EM\\Desktop\\Front-End-Toda-Linda-V1--main\\Front-End-Toda-Linda-V1--main\\TodaLindaFrontEndV3\\Views\\Produto\\Index.cshtml",
+              "RelativeToolTip": "TodaLindaFrontEndV3\\Views\\Produto\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-24T10:53:30.712Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "20251016180932_ADBANCO.cs",
+              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Desktop\\Front-End-Toda-Linda-V1--main\\Front-End-Toda-Linda-V1--main\\TodaLindaFrontEndV3\\Data\\Migrations\\20251016180932_ADBANCO.cs",
+              "RelativeDocumentMoniker": "TodaLindaFrontEndV3\\Data\\Migrations\\20251016180932_ADBANCO.cs",
+              "ToolTip": "C:\\Users\\SENAI3EM\\Desktop\\Front-End-Toda-Linda-V1--main\\Front-End-Toda-Linda-V1--main\\TodaLindaFrontEndV3\\Data\\Migrations\\20251016180932_ADBANCO.cs",
+              "RelativeToolTip": "TodaLindaFrontEndV3\\Data\\Migrations\\20251016180932_ADBANCO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T18:09:32.713Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Desktop\\Front-End-Toda-Linda-V1--main\\Front-End-Toda-Linda-V1--main\\TodaLindaFrontEndV3\\appsettings.json",
+              "RelativeDocumentMoniker": "TodaLindaFrontEndV3\\appsettings.json",
+              "ToolTip": "C:\\Users\\SENAI3EM\\Desktop\\Front-End-Toda-Linda-V1--main\\Front-End-Toda-Linda-V1--main\\TodaLindaFrontEndV3\\appsettings.json",
+              "RelativeToolTip": "TodaLindaFrontEndV3\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAACLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-16T18:05:32.63Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Desktop\\Front-End-Toda-Linda-V1--main\\Front-End-Toda-Linda-V1--main\\TodaLindaFrontEndV3\\Views\\Admistrador\\Create.cshtml",
+              "RelativeDocumentMoniker": "TodaLindaFrontEndV3\\Views\\Admistrador\\Create.cshtml",
+              "ToolTip": "C:\\Users\\SENAI3EM\\Desktop\\Front-End-Toda-Linda-V1--main\\Front-End-Toda-Linda-V1--main\\TodaLindaFrontEndV3\\Views\\Admistrador\\Create.cshtml",
+              "RelativeToolTip": "TodaLindaFrontEndV3\\Views\\Admistrador\\Create.cshtml",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAABgAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-24T15:25:37.227Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Desktop\\Front-End-Toda-Linda-V1--main\\Front-End-Toda-Linda-V1--main\\TodaLindaFrontEndV3\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "TodaLindaFrontEndV3\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\SENAI3EM\\Desktop\\Front-End-Toda-Linda-V1--main\\Front-End-Toda-Linda-V1--main\\TodaLindaFrontEndV3\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "TodaLindaFrontEndV3\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACgAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-24T10:53:39.976Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Desktop\\Front-End-Toda-Linda-V1--main\\Front-End-Toda-Linda-V1--main\\TodaLindaFrontEndV3\\Program.cs",
+              "RelativeDocumentMoniker": "TodaLindaFrontEndV3\\Program.cs",
+              "ToolTip": "C:\\Users\\SENAI3EM\\Desktop\\Front-End-Toda-Linda-V1--main\\Front-End-Toda-Linda-V1--main\\TodaLindaFrontEndV3\\Program.cs",
+              "RelativeToolTip": "TodaLindaFrontEndV3\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T19:58:22.069Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "_Layout_Novidades.cshtml",
+              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Desktop\\Front-End-Toda-Linda-V1--main\\Front-End-Toda-Linda-V1--main\\TodaLindaFrontEndV3\\Views\\Shared\\_Layout_Novidades.cshtml",
+              "RelativeDocumentMoniker": "TodaLindaFrontEndV3\\Views\\Shared\\_Layout_Novidades.cshtml",
+              "ToolTip": "C:\\Users\\SENAI3EM\\Desktop\\Front-End-Toda-Linda-V1--main\\Front-End-Toda-Linda-V1--main\\TodaLindaFrontEndV3\\Views\\Shared\\_Layout_Novidades.cshtml",
+              "RelativeToolTip": "TodaLindaFrontEndV3\\Views\\Shared\\_Layout_Novidades.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACUAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T16:44:57.945Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ProdutoController.cs",
+              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Desktop\\Front-End-Toda-Linda-V1--main\\Front-End-Toda-Linda-V1--main\\TodaLindaFrontEndV3\\Controllers\\ProdutoController.cs",
+              "RelativeDocumentMoniker": "TodaLindaFrontEndV3\\Controllers\\ProdutoController.cs",
+              "ToolTip": "C:\\Users\\SENAI3EM\\Desktop\\Front-End-Toda-Linda-V1--main\\Front-End-Toda-Linda-V1--main\\TodaLindaFrontEndV3\\Controllers\\ProdutoController.cs",
+              "RelativeToolTip": "TodaLindaFrontEndV3\\Controllers\\ProdutoController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T10:54:58.286Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CdaController.cs",
+              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Desktop\\Front-End-Toda-Linda-V1--main\\Front-End-Toda-Linda-V1--main\\TodaLindaFrontEndV3\\Controllers\\CdaController.cs",
+              "RelativeDocumentMoniker": "TodaLindaFrontEndV3\\Controllers\\CdaController.cs",
+              "ToolTip": "C:\\Users\\SENAI3EM\\Desktop\\Front-End-Toda-Linda-V1--main\\Front-End-Toda-Linda-V1--main\\TodaLindaFrontEndV3\\Controllers\\CdaController.cs",
+              "RelativeToolTip": "TodaLindaFrontEndV3\\Controllers\\CdaController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T15:57:32.32Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Desktop\\Front-End-Toda-Linda-V1--main\\Front-End-Toda-Linda-V1--main\\TodaLindaFrontEndV3\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "TodaLindaFrontEndV3\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\SENAI3EM\\Desktop\\Front-End-Toda-Linda-V1--main\\Front-End-Toda-Linda-V1--main\\TodaLindaFrontEndV3\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "TodaLindaFrontEndV3\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAYwIkAAABhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T15:59:53.519Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Desktop\\Front-End-Toda-Linda-V1--main\\Front-End-Toda-Linda-V1--main\\TodaLindaFrontEndV3\\Views\\Cda\\Index.cshtml",
+              "RelativeDocumentMoniker": "TodaLindaFrontEndV3\\Views\\Cda\\Index.cshtml",
+              "ToolTip": "C:\\Users\\SENAI3EM\\Desktop\\Front-End-Toda-Linda-V1--main\\Front-End-Toda-Linda-V1--main\\TodaLindaFrontEndV3\\Views\\Cda\\Index.cshtml",
+              "RelativeToolTip": "TodaLindaFrontEndV3\\Views\\Cda\\Index.cshtml",
+              "ViewState": "AgIAAJIAAAAAAAAAAAAiwKMAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T15:55:52.615Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CarrinhoController.cs",
+              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Desktop\\Front-End-Toda-Linda-V1--main\\Front-End-Toda-Linda-V1--main\\TodaLindaFrontEndV3\\Controllers\\CarrinhoController.cs",
+              "RelativeDocumentMoniker": "TodaLindaFrontEndV3\\Controllers\\CarrinhoController.cs",
+              "ToolTip": "C:\\Users\\SENAI3EM\\Desktop\\Front-End-Toda-Linda-V1--main\\Front-End-Toda-Linda-V1--main\\TodaLindaFrontEndV3\\Controllers\\CarrinhoController.cs",
+              "RelativeToolTip": "TodaLindaFrontEndV3\\Controllers\\CarrinhoController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T15:57:49.716Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Desktop\\Front-End-Toda-Linda-V1--main\\Front-End-Toda-Linda-V1--main\\TodaLindaFrontEndV3\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "TodaLindaFrontEndV3\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\SENAI3EM\\Desktop\\Front-End-Toda-Linda-V1--main\\Front-End-Toda-Linda-V1--main\\TodaLindaFrontEndV3\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "TodaLindaFrontEndV3\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T15:56:36Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Desktop\\Front-End-Toda-Linda-V1--main\\Front-End-Toda-Linda-V1--main\\TodaLindaFrontEndV3\\Views\\Carrinho\\Index.cshtml",
+              "RelativeDocumentMoniker": "TodaLindaFrontEndV3\\Views\\Carrinho\\Index.cshtml",
+              "ToolTip": "C:\\Users\\SENAI3EM\\Desktop\\Front-End-Toda-Linda-V1--main\\Front-End-Toda-Linda-V1--main\\TodaLindaFrontEndV3\\Views\\Carrinho\\Index.cshtml",
+              "RelativeToolTip": "TodaLindaFrontEndV3\\Views\\Carrinho\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T15:56:01.933Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "_Layout_Cda.cshtml",
+              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Desktop\\Front-End-Toda-Linda-V1--main\\Front-End-Toda-Linda-V1--main\\TodaLindaFrontEndV3\\Views\\Shared\\_Layout_Cda.cshtml",
+              "RelativeDocumentMoniker": "TodaLindaFrontEndV3\\Views\\Shared\\_Layout_Cda.cshtml",
+              "ToolTip": "C:\\Users\\SENAI3EM\\Desktop\\Front-End-Toda-Linda-V1--main\\Front-End-Toda-Linda-V1--main\\TodaLindaFrontEndV3\\Views\\Shared\\_Layout_Cda.cshtml",
+              "RelativeToolTip": "TodaLindaFrontEndV3\\Views\\Shared\\_Layout_Cda.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACUAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T22:04:31.234Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "_LoginPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Desktop\\Front-End-Toda-Linda-V1--main\\Front-End-Toda-Linda-V1--main\\TodaLindaFrontEndV3\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeDocumentMoniker": "TodaLindaFrontEndV3\\Views\\Shared\\_LoginPartial.cshtml",
+              "ToolTip": "C:\\Users\\SENAI3EM\\Desktop\\Front-End-Toda-Linda-V1--main\\Front-End-Toda-Linda-V1--main\\TodaLindaFrontEndV3\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeToolTip": "TodaLindaFrontEndV3\\Views\\Shared\\_LoginPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T22:15:00.58Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "CddController.cs",
+              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Desktop\\Front-End-Toda-Linda-V1--main\\Front-End-Toda-Linda-V1--main\\TodaLindaFrontEndV3\\Controllers\\CddController.cs",
+              "RelativeDocumentMoniker": "TodaLindaFrontEndV3\\Controllers\\CddController.cs",
+              "ToolTip": "C:\\Users\\SENAI3EM\\Desktop\\Front-End-Toda-Linda-V1--main\\Front-End-Toda-Linda-V1--main\\TodaLindaFrontEndV3\\Controllers\\CddController.cs",
+              "RelativeToolTip": "TodaLindaFrontEndV3\\Controllers\\CddController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T15:58:05.937Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Desktop\\Front-End-Toda-Linda-V1--main\\Front-End-Toda-Linda-V1--main\\TodaLindaFrontEndV3\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "TodaLindaFrontEndV3\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\SENAI3EM\\Desktop\\Front-End-Toda-Linda-V1--main\\Front-End-Toda-Linda-V1--main\\TodaLindaFrontEndV3\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "TodaLindaFrontEndV3\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-09-18T15:59:09.709Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "_Layout_Novidades.cshtml.css",
+              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Desktop\\Front-End-Toda-Linda-V1--main\\Front-End-Toda-Linda-V1--main\\TodaLindaFrontEndV3\\Views\\Shared\\_Layout_Novidades.cshtml.css",
+              "RelativeDocumentMoniker": "TodaLindaFrontEndV3\\Views\\Shared\\_Layout_Novidades.cshtml.css",
+              "ToolTip": "C:\\Users\\SENAI3EM\\Desktop\\Front-End-Toda-Linda-V1--main\\Front-End-Toda-Linda-V1--main\\TodaLindaFrontEndV3\\Views\\Shared\\_Layout_Novidades.cshtml.css",
+              "RelativeToolTip": "TodaLindaFrontEndV3\\Views\\Shared\\_Layout_Novidades.cshtml.css",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-09-18T16:51:51.778Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

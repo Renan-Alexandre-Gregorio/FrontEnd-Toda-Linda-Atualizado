@@ -1,0 +1,107 @@
+﻿@model List<TodaLindaFrontEndV3.Models.Produto>
+@{
+    ViewBag.Title = "Categoria de Produtos";
+}
+
+<div class="container-fluid">
+    <div class="row">
+        <div class="col-md-12">
+            <div class="header-section bg-light p-3 border-bottom">
+                <h5 class="text-center">Mensagem ao cliente</h5>
+            </div>
+        </div>
+    </div>
+
+    <div class="row mt-3">
+        <div class="col-md-3">
+            <div class="sidebar bg-light p-3 border rounded">
+                <h6>Categoria dos produtos</h6>
+                <p>Nº de produtos: <strong>@Model.Count</strong></p>
+                <div class="empty-placeholder border p-3 text-center text-muted">
+                    Escolha um produto ao lado!
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-9">
+            <div class="row">
+                @if (Model.Any())
+                {
+                    foreach (var produto in Model)
+                    {
+                        <div class="col-md-4 mb-3">
+                            <div class="card border rounded h-100">
+                                <div class="card-body text-center p-3 d-flex flex-column align-items-center">
+
+                                    <!-- Estrela -->
+                                    <div class="star mb-2">★</div>
+
+                                    <!-- Imagem do produto -->
+                                    <img src="@(string.IsNullOrEmpty(produto.Imagem) ? "~/images/default-product.png" : produto.Imagem)"
+                                         alt="@produto.Nome"
+                                         class="mb-2"
+                                         style="width: 150px; height: 150px; object-fit: cover; border-radius: 4px;" />
+
+                                    <!-- Nome do produto -->
+                                    <h6 class="card-title">@produto.Nome</h6>
+
+                                    <!-- Preço -->
+                                    <p class="text-danger fw-bold">
+                                        R$ @produto.Preco.ToString("N2")
+                                    </p>
+
+                                    <!-- Categoria -->
+                                    <small class="text-muted">@produto.categoriaNome</small>
+
+                                    <!-- Botão -->
+                                    <button class="btn btn-outline-primary btn-sm mt-2">Ver detalhes</button>
+
+                                </div>
+                            </div>
+                        </div>
+                    }
+                }
+                else
+                {
+                    <div class="col-12 text-center text-muted">
+                        Nenhum produto encontrado.
+                    </div>
+                }
+            </div>
+
+            <div class="text-center mt-3">
+                <button class="btn btn-link">Ver mais.</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .header-section {
+        background-color: #f5f5f5;
+    }
+
+    .sidebar {
+        min-height: 300px;
+    }
+
+    .empty-placeholder {
+        min-height: 200px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .star {
+        font-size: 20px;
+        color: #ffc107;
+    }
+
+    .product-photo-placeholder {
+        border-radius: 8px;
+    }
+
+    .card {
+        box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+</style>

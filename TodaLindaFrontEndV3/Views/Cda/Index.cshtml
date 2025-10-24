@@ -1,0 +1,174 @@
+﻿@model dynamic
+
+@{
+    ViewData["Title"] = "Central de Atendimento";
+}
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+    .container {
+        padding: 20px;
+    }
+
+    h1 {
+        text-align: center;
+        margin-bottom: 30px;
+        font-weight: bold;
+    }
+
+    /* Botões principais */
+    .option-btn {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        background: #fff;
+        border: 1px solid #ddd;
+        border-radius: 10px;
+        padding: 20px;
+        font-weight: bold;
+        box-shadow: 2px 2px 6px rgba(0,0,0,0.1);
+        cursor: pointer;
+        transition: 0.2s;
+    }
+
+        .option-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 3px 3px 10px rgba(0,0,0,0.15);
+        }
+
+        .option-btn i {
+            font-size: 22px;
+            margin-bottom: 8px;
+        }
+
+    /* Cards de aviso */
+    .info-card {
+        background: #fff;
+        border-radius: 10px;
+        padding: 15px;
+        box-shadow: 2px 2px 6px rgba(0,0,0,0.1);
+        border-left: 8px solid #ffc107;
+        margin-bottom: 15px;
+    }
+
+        .info-card h5 {
+            margin: 0;
+            font-weight: bold;
+        }
+
+        .info-card a {
+            color: #007bff;
+            text-decoration: none;
+        }
+
+    /* Seções inferiores */
+    .section-box {
+        background: #f5f5f5;
+        padding: 20px;
+        border-radius: 10px;
+        margin-top: 20px;
+    }
+
+        .section-box h4 {
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+    .contact-box {
+        border: 1px solid #999;
+        border-radius: 8px;
+        padding: 10px;
+    }
+
+        .contact-box p {
+            margin: 8px 0;
+        }
+
+        .contact-box i {
+            margin-right: 8px;
+        }
+
+    .btn-dark {
+        background: #000;
+        border-radius: 6px;
+        font-weight: bold;
+    }
+</style>
+
+<div class="container">
+    <h1>Central de atendimento</h1>
+
+    <!-- Botões principais -->
+    <div class="row mb-4 text-center">
+        <div class="col-md-3">
+            <div class="option-btn">
+                <i class="fa-solid fa-bag-shopping"></i>
+                Black Friday
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="option-btn">
+                <i class="fa-solid fa-credit-card"></i>
+                Cartão da loja
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="info-card">
+                <h5>Assunto</h5>
+                <p>Texto</p>
+                <a href="#">Link de consulta</a>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="info-card">
+                <h5>Assunto</h5>
+                <p>Texto</p>
+                <a href="#">Link de consulta</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="row mb-4 text-center">
+        <div class="col-md-3">
+            <div class="option-btn">
+                <i class="fa-solid fa-user"></i>
+                Cadastro
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="option-btn">
+                <i class="fa-solid fa-percent"></i>
+                Descontos
+            </div>
+        </div>
+    </div>
+
+    <!-- Seções inferiores -->
+    <div class="row section-box">
+        <div class="col-md-4">
+            <h4>Loja online</h4>
+            <p>Tire suas dúvidas pelo nosso chat</p>
+            <button class="btn btn-dark btn-block">Fale conosco</button>
+        </div>
+        <div class="col-md-4">
+            <h4>Telefone para contato</h4>
+            <div class="contact-box">
+                <p><i class="fa-solid fa-phone"></i> (00) 0000 0000</p>
+                <p><i class="fa-solid fa-phone"></i> (00) 0000 0000</p>
+                <p><i class="fa-solid fa-phone"></i> (00) 0000 0000</p>
+                <p><i class="fa-solid fa-phone"></i> (00) 0000 0000</p>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <h4>Loja física</h4>
+            <p><i class="fa-solid fa-location-dot"></i> Localize a loja mais próxima</p>
+            <div class="contact-box">
+                <p><i class="fa-solid fa-clock"></i> Sexta a Sábado</p>
+                <p class="text-success">Aberto: hh:mm</p>
+                <p class="text-danger">Fechado: hh:mm</p>
+            </div>
+        </div>
+    </div>
+</div>

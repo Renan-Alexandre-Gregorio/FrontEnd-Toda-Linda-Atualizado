@@ -1,0 +1,103 @@
+is_global = true
+build_property.TargetFramework = net8.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = TodaLindaFrontEndV3
+build_property.RootNamespace = TodaLindaFrontEndV3
+build_property.ProjectDir = C:\Users\SENAI3EM\Desktop\Front-End-Toda-Linda-V1--main\Front-End-Toda-Linda-V1--main\TodaLindaFrontEndV3\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = C:\Users\SENAI3EM\Desktop\Front-End-Toda-Linda-V1--main\Front-End-Toda-Linda-V1--main\TodaLindaFrontEndV3
+build_property._RazorSourceGeneratorDebug = 
+
+[C:/Users/SENAI3EM/Desktop/Front-End-Toda-Linda-V1--main/Front-End-Toda-Linda-V1--main/TodaLindaFrontEndV3/Areas/Identity/Pages/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcSWRlbnRpdHlcUGFnZXNcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/SENAI3EM/Desktop/Front-End-Toda-Linda-V1--main/Front-End-Toda-Linda-V1--main/TodaLindaFrontEndV3/Views/Admistrador/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaXN0cmFkb3JcQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/SENAI3EM/Desktop/Front-End-Toda-Linda-V1--main/Front-End-Toda-Linda-V1--main/TodaLindaFrontEndV3/Views/Admistrador/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaXN0cmFkb3JcRGVsZXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/SENAI3EM/Desktop/Front-End-Toda-Linda-V1--main/Front-End-Toda-Linda-V1--main/TodaLindaFrontEndV3/Views/Admistrador/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaXN0cmFkb3JcRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/SENAI3EM/Desktop/Front-End-Toda-Linda-V1--main/Front-End-Toda-Linda-V1--main/TodaLindaFrontEndV3/Views/Admistrador/Financeiro.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaXN0cmFkb3JcRmluYW5jZWlyby5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/SENAI3EM/Desktop/Front-End-Toda-Linda-V1--main/Front-End-Toda-Linda-V1--main/TodaLindaFrontEndV3/Views/Admistrador/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaXN0cmFkb3JcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/SENAI3EM/Desktop/Front-End-Toda-Linda-V1--main/Front-End-Toda-Linda-V1--main/TodaLindaFrontEndV3/Views/Admistrador/Tecnologia.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaXN0cmFkb3JcVGVjbm9sb2dpYS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/SENAI3EM/Desktop/Front-End-Toda-Linda-V1--main/Front-End-Toda-Linda-V1--main/TodaLindaFrontEndV3/Views/Carrinho/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2FycmluaG9cSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/SENAI3EM/Desktop/Front-End-Toda-Linda-V1--main/Front-End-Toda-Linda-V1--main/TodaLindaFrontEndV3/Views/Cda/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2RhXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/SENAI3EM/Desktop/Front-End-Toda-Linda-V1--main/Front-End-Toda-Linda-V1--main/TodaLindaFrontEndV3/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/SENAI3EM/Desktop/Front-End-Toda-Linda-V1--main/Front-End-Toda-Linda-V1--main/TodaLindaFrontEndV3/Views/Novidades/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTm92aWRhZGVzXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/SENAI3EM/Desktop/Front-End-Toda-Linda-V1--main/Front-End-Toda-Linda-V1--main/TodaLindaFrontEndV3/Views/Produto/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJvZHV0b1xJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/SENAI3EM/Desktop/Front-End-Toda-Linda-V1--main/Front-End-Toda-Linda-V1--main/TodaLindaFrontEndV3/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/SENAI3EM/Desktop/Front-End-Toda-Linda-V1--main/Front-End-Toda-Linda-V1--main/TodaLindaFrontEndV3/Views/Shared/_LoginPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9Mb2dpblBhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/SENAI3EM/Desktop/Front-End-Toda-Linda-V1--main/Front-End-Toda-Linda-V1--main/TodaLindaFrontEndV3/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/SENAI3EM/Desktop/Front-End-Toda-Linda-V1--main/Front-End-Toda-Linda-V1--main/TodaLindaFrontEndV3/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/SENAI3EM/Desktop/Front-End-Toda-Linda-V1--main/Front-End-Toda-Linda-V1--main/TodaLindaFrontEndV3/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/SENAI3EM/Desktop/Front-End-Toda-Linda-V1--main/Front-End-Toda-Linda-V1--main/TodaLindaFrontEndV3/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-fg3kjyy6so
+
+[C:/Users/SENAI3EM/Desktop/Front-End-Toda-Linda-V1--main/Front-End-Toda-Linda-V1--main/TodaLindaFrontEndV3/Views/Shared/_Layout_Carrinho.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXRfQ2FycmluaG8uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-ue388kzu8d
+
+[C:/Users/SENAI3EM/Desktop/Front-End-Toda-Linda-V1--main/Front-End-Toda-Linda-V1--main/TodaLindaFrontEndV3/Views/Shared/_Layout_Cda.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXRfQ2RhLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = b-o8w9ybqeuh
+
+[C:/Users/SENAI3EM/Desktop/Front-End-Toda-Linda-V1--main/Front-End-Toda-Linda-V1--main/TodaLindaFrontEndV3/Views/Shared/_Layout_Novidades.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXRfTm92aWRhZGVzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = b-4wb3xvwnsa
